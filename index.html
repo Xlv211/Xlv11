@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MATH 10 – Chinh phục Toán học</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <a href="#" class="logo">Σ MATH 10</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Trang chủ</a>
+      <a href="#topics">Chuyên đề</a>
+      <a href="#practice">Luyện tập</a>
+      <a href="#tools">Công cụ</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <span class="badge">GDPT 2018 • Lớp 10</span>
+      <h1>Chinh phục Toán 10 — <span class="highlight">Học thông minh</span>, tiến bộ mỗi ngày</h1>
+      <p>Đại số, Hình học, Thống kê & Xác suất — đầy đủ lý thuyết, công thức và bài tập tương tác.</p>
+      <div class="hero-buttons">
+        <a href="#topics" class="btn btn-white">Bắt đầu học ngay</a>
+        <a href="#practice" class="btn btn-outline">Luyện tập thử</a>
+      </div>
+    </div>
+    <div class="hero-illustration">Σ</div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats">
+    <div class="stat-card">
+      <div class="stat-icon">📘</div>
+      <div>
+        <div class="stat-value">17</div>
+        <div class="stat-label">Chuyên đề</div>
+      </div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-icon">✏️</div>
+      <div>
+        <div class="stat-value">10+</div>
+        <div class="stat-label">Bài tập</div>
+      </div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-icon">🎯</div>
+      <div>
+        <div class="stat-value">3</div>
+        <div class="stat-label">Khối kiến thức</div>
+      </div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-icon">📐</div>
+      <div>
+        <div class="stat-value">6</div>
+        <div class="stat-label">Công thức</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOPICS -->
+  <section id="topics" class="section">
+    <h2>Chuyên đề Toán 10</h2>
+    <div id="topicsContainer"></div>
+  </section>
+
+  <!-- PRACTICE -->
+  <section id="practice" class="section section-gray">
+    <h2>Luyện tập tương tác</h2>
+    <div id="practiceContainer"></div>
+    <div id="practiceResult"></div>
+  </section>
+
+  <!-- TOOLS -->
+  <section id="tools" class="section">
+    <h2>Công cụ học tập</h2>
+
+    <div class="tool-block">
+      <h3>🧮 Máy tính toán học</h3>
+      <input id="calcInput" type="text" placeholder="Nhập biểu thức, ví dụ 2+3*4 hoặc (5-2)/3" />
+      <button id="calcBtn" class="btn btn-primary">Tính</button>
+      <div id="calcResult" class="calc-result">—</div>
+    </div>
+
+    <div class="tool-block">
+      <h3>📐 Bảng công thức</h3>
+      <div id="formulasContainer" class="formula-grid"></div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© 2024 MATH 10 – Chinh phục Toán học. Website học tập dành cho học sinh lớp 10.</p>
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+  <script>
+    // Render công thức KaTeX sau khi DOM sẵn sàng
+    document.addEventListener("DOMContentLoaded", () => {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: "$$", right: "$$", display: true },
+          { left: "$", right: "$", display: false }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+</body>
+</html>
